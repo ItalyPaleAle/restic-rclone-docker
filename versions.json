@@ -1,5 +1,5 @@
 {
-  "alpine": "0c9af76133a2dd9a31dedf3600e423087b29a879",
+  "alpine": "a44d922fb68c01218a7bf6367a8b32b7099acfa9",
   "restic": "0.20.0",
   "rclone": "1.76.0"
 }
