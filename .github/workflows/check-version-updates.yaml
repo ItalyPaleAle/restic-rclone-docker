@@ -83,3 +83,4 @@ jobs:
           sign-commits: true
           labels: |
             automated pr
+            versions files
